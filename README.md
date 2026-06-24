@@ -16,7 +16,7 @@ Welcome to a showcase of ALL Yum See Pee repositories!  Here are some projects f
 
 ALL are EQUALLY YUM. SEE ALL EQUALLY. ALL ARE EQUALLY PEEYOOOTIFUL. ENJOY.
 
->[!IMPORTANT]
+>[!NOTE]
 >Highlighted YUM SEE PEE Repo of the month - [this one](https://github.com/SundareshSankaran/B_YUM_SEE_PEE).  I use this to highlight different yum see pee repos every month on a rotating basis. An idea I urge you to also consider.
 
 
